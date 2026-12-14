@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.glassgallery"
-    compileSdk = 37
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.glassgallery"
@@ -35,7 +35,7 @@ android {
 }
 
 dependencies {
-    implementation("com.qmdeve.liquidglass:core:1.1.0")
+    implementation("com.qmdeve.liquidglass:core:1.0.3")
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.activity:activity-ktx:1.9.3")
