@@ -5,12 +5,12 @@ glass-inspired interface.
 
 ## Download the APK
 
-<a href="https://github.com/justinsamueldez-del/Apple-Gallery-/actions/workflows/build-apk.yml?query=branch%3Amain"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge&logo=android"></a>
+<a href="https://github.com/justinsamueldez-del/Apple-Gallery-/releases/latest/download/app-debug.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge&logo=android"></a>
 
-Select the latest successful **Build APK** run, then download **GlassGallery-APK**
-from the **Artifacts** section at the bottom of the run page. Extract the downloaded
-ZIP and install `app-debug.apk` on an Android device.
+The button downloads the APK directly. Open the downloaded file to install it. This
+app requires Android 13 (API 33) or newer. If Android blocks the installation, allow
+your browser or file manager to **Install unknown apps**, then open the APK again.
 
-The APK is built automatically whenever changes are pushed to `main`. You can also
-start a build manually from the **Actions** tab by choosing **Build APK** and
-selecting **Run workflow**.
+The APK is built and published automatically whenever changes are pushed to `main`.
+You can also start a build manually from the **Actions** tab by choosing **Build APK**
+and selecting **Run workflow**.
