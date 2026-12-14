@@ -199,7 +199,7 @@ class MainActivity : AppCompatActivity() {
                     1
                 }
         }
-        gridManager.isSpanIndexCacheEnabled = true
+        gridManager.spanSizeLookup.setSpanIndexCacheEnabled(true)
     }
 
     private fun setupGlass() {
